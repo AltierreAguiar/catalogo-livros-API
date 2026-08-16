@@ -47,4 +47,8 @@ public class LivroService {
     public Optional<Livro> buscarPorId(Long id) {
         return livroRepository.findById(id);
     }
+
+    public List<Livro> buscarPorAutor(String autor){
+        return livroRepository.findByAutorContainingIgnoreCase(autor);
+    }
 }

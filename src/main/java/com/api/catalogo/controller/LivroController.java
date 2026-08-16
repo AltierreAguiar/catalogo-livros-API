@@ -45,4 +45,9 @@ public class LivroController {
         livroService.deletar(id);
         return ResponseEntity.noContent().build();
     }
+
+    @GetMapping("/buscar")
+    public List<Livro> buscarAutor(@RequestParam String autor){
+        return livroService.buscarPorAutor(autor);
+    }
 }
