@@ -1,4 +1,4 @@
-package com.seunome.catalogolivros.model;
+package com.api.catalogo.entities;
 
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotBlank;
