@@ -34,7 +34,6 @@ public class LivroService {
                     livro.setAutor(livroAtualizado.getAutor());
                     livro.setCategoria(livroAtualizado.getCategoria());
                     livro.setAnoPublicacao(livroAtualizado.getAnoPublicacao());
-                    livro.setIsbn(livroAtualizado.getIsbn());
                     return livroRepository.save(livro);
                 })
                 .orElseThrow(() -> new RuntimeException("Livro não encontrado com id: " + id));

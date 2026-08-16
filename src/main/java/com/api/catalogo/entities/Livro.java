@@ -23,18 +23,15 @@ public class Livro {
     @NotNull(message = "O ano de publicação é obrigatório")
     private Integer anoPublicacao;
 
-    private String isbn;
-
     // Construtores
     public Livro() {
     }
 
-    public Livro(String titulo, String autor, String categoria, Integer anoPublicacao, String isbn) {
+    public Livro(String titulo, String autor, String categoria, Integer anoPublicacao) {
         this.titulo = titulo;
         this.autor = autor;
         this.categoria = categoria;
         this.anoPublicacao = anoPublicacao;
-        this.isbn = isbn;
     }
 
     // Getters e Setters
@@ -78,11 +75,6 @@ public class Livro {
         this.anoPublicacao = anoPublicacao;
     }
 
-    public String getIsbn() {
-        return isbn;
-    }
 
-    public void setIsbn(String isbn) {
-        this.isbn = isbn;
-    }
+
 }
